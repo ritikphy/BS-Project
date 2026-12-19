@@ -1,2 +1,2 @@
 # BS-Project
-one-year (two-semester) project 
+This work was carried out as a one-year (two-semester) project under the supervision of Prof. Nirmalya Ghosh at IISER Kolkata. While it was a theoretical reading and review project, I independently worked through all the analytical derivations, detailed proofs, and Python numerical simulations presented in the report. This project introduced me to the fascinating concepts of quantum weak measurements, and it has played a major role in shaping my research direction.
